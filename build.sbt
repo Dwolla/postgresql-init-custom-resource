@@ -66,7 +66,7 @@ lazy val `postgresql-init-core` = (project in file("."))
         "org.typelevel" %% "literally" % "1.2.0",
         "org.scalameta" %% "munit" % "1.2.4" % Test,
         "org.typelevel" %% "munit-cats-effect" % "2.1.0" % Test,
-        "org.typelevel" %% "cats-effect-testkit" % "3.7.1" % Test,
+        "org.typelevel" %% "cats-effect-testkit" % "3.7.2" % Test,
         "org.scalameta" %% "munit-scalacheck" % "1.3.1" % Test,
         "io.circe" %% "circe-literal" % circeV % Test,
         "com.dwolla" %% "dwolla-otel-natchez" % "0.2.11" % Test,
